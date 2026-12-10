@@ -66,6 +66,7 @@ export default function Pillars({ section }: { section?: PillarSection }) {
                     </li>
                   ))}
                 </ul>
+ 
               </div>
             </article>
           ) : null}
