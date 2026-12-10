@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #142b45;
+  --brand: #1685c7;
+  --silver: #aeb8c2;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  font-size: 17px;
+}
+
+body {
+  font-family: var(--font-vazirmatn), Tahoma, "Segoe UI", system-ui, sans-serif;
+  background: #000000;
+  color: #e5e7eb;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #1685c7;
+  color: #fff;
+}
+
+/* Hero scene: keep the full pylon visible, brighten the panel/shed band */
+.hero-scene img {
+  object-fit: contain;
+  object-position: bottom left;
+  filter: brightness(1.32) contrast(1.06) saturate(1.15);
+}
+
+@media (max-width: 760px) {
+  .hero-scene img {
+    object-fit: cover;
+    object-position: center bottom;
+  }
+}
+
+/* Ticker */
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+
+.ticker-track {
+  animation: ticker-scroll 36s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
