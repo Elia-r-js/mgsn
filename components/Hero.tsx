@@ -4,7 +4,14 @@ import { CERTIFICATES, PHONE_TEL, TICKER_ITEMS } from "@/lib/data";
 const HERO_ALT =
   "دکل بزرگ انتقال برق با فرم مثلثی به‌صورت کامل، ردیف پنل‌های خورشیدی در پایین دکل و سوله‌های صنعتی در پشت پنل‌ها، روی پس‌زمینه کاملاً مشکی";
 
-const { props: { srcSet: heroDesktopSrcSet, src: heroDesktopSrc } } = getImageProps({
+const {
+  props: {
+    srcSet: heroDesktopSrcSet,
+    src: heroDesktopSrc,
+    width: heroDesktopWidth,
+    height: heroDesktopHeight,
+  },
+} = getImageProps({
   alt: HERO_ALT,
   sizes: "(max-width: 760px) 100vw, 50vw",
   src: "/images/hero-pylon-wide.jpg",
@@ -16,8 +23,8 @@ const { props: { srcSet: heroMobileSrcSet, ...heroMobileProps } } = getImageProp
   alt: HERO_ALT,
   sizes: "(max-width: 760px) 100vw, 50vw",
   src: "/images/hero-pylon-mobile.jpg",
-  width: 1408,
-  height: 1760,
+  width: 800,
+  height: 1200,
 });
 
 export default function Hero() {
@@ -35,6 +42,8 @@ export default function Hero() {
               {...heroMobileProps}
               src={heroDesktopSrc}
               srcSet={heroDesktopSrcSet}
+              width={heroDesktopWidth}
+              height={heroDesktopHeight}
               alt={HERO_ALT}
               loading="eager"
               fetchPriority="high"
