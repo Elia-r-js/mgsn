@@ -38,10 +38,10 @@ export default function Hero() {
               alt={HERO_ALT}
               loading="eager"
               fetchPriority="high"
-              className="absolute inset-0 h-full w-full object-cover object-center"
+              className="absolute inset-0 h-full w-full object-cover object-center brightness-[1.32] contrast-[1.06] saturate-[1.15]"
             />
           </picture>
-          <div className="absolute inset-0 -z-10 bg-black/50" aria-hidden="true" />
+          <div className="absolute inset-0 -z-10 bg-black/20" aria-hidden="true" />
           <div className="relative z-10 px-5 py-8 md:px-8 md:py-10">
             <p className="text-sm font-semibold text-silver">
               Moein Gostaran Niroo Sazeh — Engineering, Procurement, Construction
