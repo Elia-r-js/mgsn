@@ -81,3 +81,4 @@ public/images/    # photos extracted from the HTML version (real files, no base6
 - The contact form does not send mail by itself: it opens the visitor's email
   app with a prefilled message to `mohammadlou.m69@gmail.com`, same as the
   HTML version.
+# mgsn
